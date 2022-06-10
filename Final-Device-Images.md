@@ -21,7 +21,7 @@
 <br/>
 <br/>
 
-**Ambient Lights control**
+**Ambient lights control**
 
 <p float="left">
   <img src="images/f5322579174f9958e9a22e8f3bbb16b5.png">
@@ -33,7 +33,17 @@
 <br/>
 
 
-**Reverse Parking system**
+**Temperature monitor**
+
+<p align="center">
+  <img src="images/fbgtrdrbrnrbmgkbfgf8498393.png">
+</p>
+
+<br/>
+<br/>
+
+
+**Reverse parking system**
 
 <p float="left">
   <img src="images/52b4b8d50843daac27cac4ed1621e7ac.png">
@@ -44,7 +54,7 @@
 <br/>
 
 
-**System Settings**
+**System settings**
 
 <p float="left">
   <img src="images/c9b1418aa21d1f90c8f1a296714f28d9.png">
