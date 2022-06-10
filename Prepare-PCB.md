@@ -2,7 +2,7 @@
 <br/>
 
 <p align="center">
-  <img width="500" height="400" src="images/5a00e2b26e0c9d41c8c21da32139f966.jpeg">
+  <img width="700" height="500" src="images/5a00e2b26e0c9d41c8c21da32139f966.jpeg">
 </p>
 
 <br/>
@@ -13,7 +13,7 @@
 <br/>
 
 <p align="center">
-  <img src="images/2d55c0bc75a04b5132a1603bcae5a5c4.jpeg">
+  <img width="700" height="350" src="images/2d55c0bc75a04b5132a1603bcae5a5c4.jpeg">
 </p>
 
 <br/>
@@ -25,21 +25,21 @@
 <br/>
 
 <p align="center">
-  <img width="500" height="400" src="images/a8dc34870870702a86973dc33ad5befc.jpeg">
+  <img width="700" height="500" src="images/a8dc34870870702a86973dc33ad5befc.jpeg">
 </p>
 
 <br/>
 
 
 <p align="center">
-  <img width="500" height="400" src="images/92b53be8e898f3ac0bdcaac6807930e7.jpeg">
+  <img width="700" height="500" src="images/92b53be8e898f3ac0bdcaac6807930e7.jpeg">
 </p>
 
 <br/>
 
 
 <p align="center">
-  <img width="500" height="400" src="images/30092100b71e1e2f5a5e1901e7f81f6f.jpeg">
+  <img width="700" height="500" src="images/30092100b71e1e2f5a5e1901e7f81f6f.jpeg">
 </p>
 
 <br/>
