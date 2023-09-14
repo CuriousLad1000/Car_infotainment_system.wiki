@@ -12,7 +12,7 @@
 
 **Ignition system with Lock**
 
-<p float="left">
+<p float="center">
   <img src="images/83c2f109d9ba7eeaa7c2e46637455d1b.png">
   <img src="images/6ee691dc46e46fa5cabae074683dfe6a.png">
 </p>
@@ -23,7 +23,7 @@
 
 **Ambient lights control**
 
-<p float="left">
+<p float="center">
   <img src="images/f5322579174f9958e9a22e8f3bbb16b5.png">
   <img src="images/03946da73d038f187458a8008e1b53a4.png">
 </p>
@@ -45,7 +45,7 @@
 
 **Reverse parking system**
 
-<p float="left">
+<p float="center">
   <img src="images/52b4b8d50843daac27cac4ed1621e7ac.png">
   <img src="images/475d0970ee7ed92ad1d5cef8aac8f847.png">
 </p>
@@ -56,7 +56,7 @@
 
 **System settings**
 
-<p float="left">
+<p float="center">
   <img src="images/c9b1418aa21d1f90c8f1a296714f28d9.png">
   <img src="images/85051336d9fc8baf7d62af0a6f7579f2.png">
 </p>
